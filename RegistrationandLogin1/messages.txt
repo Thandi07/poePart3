@@ -1,0 +1,75 @@
+Message ID: 66
+Message Hash: 27:2:non hlelo
+Recipient: +27762045124
+Message: non much hlelo
+-----------------------
+Message ID: 37
+Message Hash: 27:1:hey love
+Recipient: +27824558991
+Message: hey baby girl momy love
+-----------------------
+Message ID: 62
+Message Hash: 27:1:thandi bafana
+Recipient: +27824558991
+Message: thandi bafana bafana
+-----------------------
+Message ID: 73
+Message Hash: 27:2:who that
+Recipient: +27762045124
+Message: who is that
+-----------------------
+Message ID: 98
+Message Hash: 27:1:tlhompho night
+Recipient: +27824558991
+Message: tlhompho going out at night
+-----------------------
+Message ID: 36
+Message Hash: 27:2:what who
+Recipient: +27762045124
+Message: what who
+-----------------------
+Message ID: 65
+Message Hash: 27:3:tlhompho assignment
+Recipient: +27820511457
+Message: tlhompho assignment
+-----------------------
+Message ID: 41
+Message Hash: 27:1:thandi you
+Recipient: +27824558991
+Message: thandi how are you
+-----------------------
+Message ID: 92
+Message Hash: 27:2:im wena
+Recipient: +27762045124
+Message: im okay wena
+-----------------------
+Message ID: 94
+Message Hash: 27:2:no mom
+Recipient: +27762045124
+Message: no one mom
+-----------------------
+Message ID: 30
+Message Hash: 27:1:thandi time
+Recipient: +27824558991
+Message: thandi what time
+-----------------------
+Message ID: 61
+Message Hash: 27:1:thandi fetsa
+Recipient: +27824558991
+Message: thandi fetsa
+-----------------------
+Message ID: 30
+Message Hash: 27:2:im done
+Recipient: +27762015124
+Message: im almost done
+-----------------------
+Message ID: 44
+Message Hash: 27:1:come home
+Recipient: +27824558991
+Message: come back home
+-----------------------
+Message ID: 51
+Message Hash: 27:2:i assignment
+Recipient: +27825448991
+Message: i have an assignment
+-----------------------
